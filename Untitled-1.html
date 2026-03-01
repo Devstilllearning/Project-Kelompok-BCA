@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bank BCA - Senantiasa di Sisi Anda</title>
+    <style>
+        /* Reset Dasar */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f9f9f9;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* Navigasi */
+        header {
+            background-color: #005aa9; /* Biru BCA */
+            color: white;
+            padding: 20px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        header h1 {
+            font-size: 24px;
+            letter-spacing: 1px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+
+        nav a:hover {
+            color: #f08200; /* Oranye BCA */
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #005aa9 0%, #003cc5 100%);
+            color: white;
+            text-align: center;
+            padding: 80px 20px;
+        }
+
+        .hero h2 {
+            font-size: 40px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            max-width: 600px;
+            margin: 0 auto 30px auto;
+            color: #e0e0e0;
+        }
+
+        .btn {
+            background-color: #f08200;
+            color: white;
+            padding: 12px 30px;
+            text-decoration: none;
+            font-size: 18px;
+            font-weight: bold;
+            border-radius: 25px;
+            transition: background-color 0.3s ease;
+            display: inline-block;
+        }
+
+        .btn:hover {
+            background-color: #cc6d00;
+        }
+
+        /* Bagian Keunggulan */
+        .features-section {
+            padding: 60px 20px;
+            text-align: center;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .features-section h3 {
+            font-size: 32px;
+            color: #005aa9;
+            margin-bottom: 40px;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+
+        .feature-card {
+            background-color: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+
+        .feature-icon {
+            font-size: 40px;
+            color: #f08200;
+            margin-bottom: 15px;
+        }
+
+        .feature-card h4 {
+            font-size: 20px;
+            margin-bottom: 10px;
+            color: #005aa9;
+        }
+
+        .feature-card p {
+            font-size: 15px;
+            color: #666;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+            font-size: 14px;
+        }
+
+        footer a {
+            color: #f08200;
+            text-decoration: none;
+        }
+
+        /* Responsivitas untuk layar kecil */
+        @media (max-width: 768px) {
+            header {
+                flex-direction: column;
+                text-align: center;
+            }
+            nav {
+                margin-top: 15px;
+            }
+            nav a {
+                margin: 0 10px;
+            }
+            .hero h2 {
+                font-size: 32px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Bank BCA</h1>
+        <nav>
+            <a href="#beranda">Beranda</a>
+            <a href="#keunggulan">Keunggulan</a>
+            <a href="https://www.bca.co.id/" target="_blank">Situs Resmi</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="beranda">
+        <h2>Solusi Perbankan Terbaik untuk Anda</h2>
+        <p>Nikmati kemudahan, keamanan, dan kenyamanan bertransaksi kapan saja dan di mana saja dengan inovasi perbankan terdepan dari BCA.</p>
+        <a href="https://www.bca.co.id/id/Individu/layanan" class="btn">Pelajari Lebih Lanjut</a>
+    </section>
+
+    <section class="features-section" id="keunggulan">
+        <h3>Mengapa Memilih BCA?</h3>
+        <div class="features-grid">
+            
+            <div class="feature-card">
+                <div class="feature-icon">🌐</div>
+                <h4>Jaringan Terluas</h4>
+                <p>Puluhan ribu ATM dan ribuan kantor cabang yang tersebar di seluruh pelosok Indonesia untuk memudahkan akses Anda.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">📱</div>
+                <h4>Inovasi Digital</h4>
+                <p>Aplikasi BCA mobile dan myBCA memberikan pengalaman perbankan digital yang praktis, cepat, dan modern langsung dari genggaman.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">🛡️</div>
+                <h4>Keamanan Terjamin</h4>
+                <p>Sistem keamanan berlapis dan teknologi enkripsi terkini untuk memastikan setiap transaksi Anda berjalan aman tanpa rasa khawatir.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">📞</div>
+                <h4>Layanan 24/7</h4>
+                <p>Tim Halo BCA siap membantu Anda kapan pun dibutuhkan, 24 jam sehari, 7 hari seminggu tanpa libur.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Made by Devon  <a href="https://www.bca.co.id/">Situs Resmi BCA</a> untuk layanan sebenarnya.</p>
+    </footer>
+
+</body>
+</html>
